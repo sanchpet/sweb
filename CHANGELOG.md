@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.2](https://github.com/sanchpet/sweb/compare/v0.19.1...v0.19.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **vps:** bump sweb-go-sdk to v0.19.0 ([#103](https://github.com/sanchpet/sweb/issues/103)) ([6d46768](https://github.com/sanchpet/sweb/commit/6d46768850d95af89926af66b7cff7f93a17e1f5))
+
 ## [0.19.1](https://github.com/sanchpet/sweb/compare/v0.19.0...v0.19.1) (2026-11-12)
 
 
